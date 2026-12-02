@@ -1,4 +1,4 @@
-package JAVA._Practice;
+package JAVA.Mathematics;
 
 /**
  * [PG] N개의 최소공배수 | 연습 · Lv.2
