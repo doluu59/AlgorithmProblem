@@ -17,9 +17,8 @@ package JAVA._Practice;
  */
 
 public class PG_lv2_SummerWinterCoding_점프와순간이동 {
-
 	public class Solution {
-		public static int solution(int n) {
+		public int solution(int n) {
 			int ans = 0;
 			while (n > 0) {
 				if (n % 2 == 1) {
