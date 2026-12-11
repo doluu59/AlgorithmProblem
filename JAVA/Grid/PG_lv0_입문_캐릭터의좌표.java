@@ -1,4 +1,4 @@
-package JAVA.Simulation;
+package JAVA.Grid;
 
 /**
  * [PG] 캐릭터의 좌표 | 입문 · Lv.0
